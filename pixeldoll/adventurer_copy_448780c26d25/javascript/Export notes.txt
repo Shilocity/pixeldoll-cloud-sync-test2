@@ -1,0 +1,7 @@
+cross-punch: Only south; other views are empty.
+Wizard hat: No frames for standing facing north, standing facing west, walk facing north, cross-punch facing south.
+Leather vest: No frames for standing facing west.
+Red cape: No frames for standing facing west.
+Messy brown hair: No frames for standing facing west.
+Steel helmet: No frames for standing facing west.
+Steel longsword: No frames for standing facing west.
