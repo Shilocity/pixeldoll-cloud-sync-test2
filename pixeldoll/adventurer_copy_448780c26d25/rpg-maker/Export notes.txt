@@ -1,0 +1,1 @@
+RPG Maker: cross-punch is left out; walking sheets hold only standing and walking frames.
