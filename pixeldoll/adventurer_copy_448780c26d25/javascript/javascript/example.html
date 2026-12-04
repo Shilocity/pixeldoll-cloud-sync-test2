@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PixelDoll JavaScript example</title>
+<style>
+  :root { color-scheme: light dark; font: 1rem system-ui, sans-serif; }
+  body { max-width: 34rem; margin: 2rem auto; padding: 0 1rem; }
+  canvas:not([hidden]) { display: block; width: min(100%, 24rem); height: auto; image-rendering: pixelated; }
+  fieldset { display: flex; flex-wrap: wrap; gap: 1rem; border: 0; padding: 1rem 0; margin: 0; }
+  label { display: grid; gap: .25rem; }
+  select, button { font: inherit; min-height: 2.75rem; max-width: 100%; }
+  button { align-self: end; }
+</style>
+<h1>PixelDoll JavaScript example</h1>
+<p id="status" role="status">Loading character…</p>
+<canvas hidden aria-label="Animated character"></canvas>
+<fieldset disabled>
+  <label>Move <select id="move"></select></label>
+  <label>Direction <select id="direction"></select></label>
+  <label>Outfit <select id="outfit"></select></label>
+  <button id="pause" type="button">Pause</button>
+</fieldset>
+<p><a href="./README.txt">Runtime guide</a></p>
+<script type="module">
+  const $ = (selector) => document.querySelector(selector);
+  const status = $('#status');
+  try {
+    const { loadPaperdoll, Paperdoll } = await import('./paperdoll.mjs');
+    const asset = await loadPaperdoll(new URL('../manifest.json', import.meta.url));
+    const doll = new Paperdoll(asset);
+    const { rig, presets, name } = asset.manifest;
+    const canvas = $('canvas'), context = canvas.getContext('2d');
+    if (!context) throw new Error('Canvas 2D is unavailable');
+    const move = $('#move'), direction = $('#direction'), outfit = $('#outfit'), pause = $('#pause');
+    let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const showPause = () => { pause.textContent = playing ? 'Pause' : 'Play'; };
+    pause.onclick = () => { playing = !playing; showPause(); };
+    showPause();
+    const options = (select, entries) =>
+      select.replaceChildren(...entries.map(({ id, name }) => new Option(name ?? id, id)));
+    const chooseMove = () => {
+      const clip = rig.animations.find(({ id }) => id === move.value);
+      const previous = direction.value;
+      options(direction, rig.directions.filter(({ id }) => !clip.directions || clip.directions.includes(id)));
+      if ([...direction.options].some(({ value }) => value === previous)) direction.value = previous;
+      doll.play(clip.id, direction.value);
+    };
+    options(move, rig.animations);
+    options(outfit, presets.length ? presets : [{ id: '', name: 'Base body' }]);
+    outfit.disabled = presets.length < 2;
+    move.onchange = chooseMove;
+    direction.onchange = () => doll.setDirection(direction.value);
+    outfit.onchange = () => doll.applyPreset(outfit.value);
+    chooseMove();
+    status.textContent = name;
+    $('fieldset').disabled = false;
+    canvas.hidden = false;
+    let last, drawn;
+    document.addEventListener('visibilitychange', () => { last = undefined; });
+    function tick(now) {
+      try {
+        if (last !== undefined && playing) doll.update(now - last);
+        last = now;
+        const frame = doll.frame();
+        if (frame !== drawn) {
+          if (canvas.width !== frame.w) canvas.width = frame.w;
+          if (canvas.height !== frame.h) canvas.height = frame.h;
+          context.putImageData(new ImageData(frame.data, frame.w, frame.h), 0, 0);
+          drawn = frame;
+        }
+        requestAnimationFrame(tick);
+      } catch (error) {
+        $('fieldset').disabled = true;
+        status.textContent = error.message + ' Reload the example to try again.';
+      }
+    }
+    requestAnimationFrame(tick);
+  } catch (error) {
+    status.textContent = error.message + ' Serve the complete export over HTTP and reload.';
+  }
+</script>
+</html>

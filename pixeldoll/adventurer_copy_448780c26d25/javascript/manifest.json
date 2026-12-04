@@ -1,0 +1,1780 @@
+{
+  "format": "pixeldoll/3",
+  "name": "Adventurer copy",
+  "app": "PixelDoll 0.1.0 (fixture from S2 chroma-mannequin outputs)",
+  "rig": {
+    "view": "low top-down",
+    "cell": {
+      "w": 64,
+      "h": 64
+    },
+    "pivot": {
+      "x": 32,
+      "y": 64
+    },
+    "directions": [
+      {
+        "id": "south"
+      },
+      {
+        "id": "east"
+      },
+      {
+        "id": "north"
+      },
+      {
+        "id": "west",
+        "mirrorOf": "east"
+      }
+    ],
+    "animations": [
+      {
+        "id": "standing",
+        "cells": 1,
+        "loop": true,
+        "frames": [
+          {
+            "cell": 0,
+            "ms": 100
+          }
+        ],
+        "kind": "state",
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "id": "walk",
+        "cells": 8,
+        "loop": true,
+        "frames": [
+          {
+            "cell": 0,
+            "ms": 100
+          },
+          {
+            "cell": 1,
+            "ms": 100
+          },
+          {
+            "cell": 2,
+            "ms": 100
+          },
+          {
+            "cell": 3,
+            "ms": 100
+          },
+          {
+            "cell": 4,
+            "ms": 100
+          },
+          {
+            "cell": 5,
+            "ms": 100
+          },
+          {
+            "cell": 6,
+            "ms": 100
+          },
+          {
+            "cell": 7,
+            "ms": 100
+          }
+        ],
+        "source": {
+          "endpoint": "/characters/animations",
+          "mode": "template",
+          "template_animation_id": "walking-8-frames"
+        },
+        "kind": "move",
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "id": "cross-punch",
+        "cells": 6,
+        "loop": true,
+        "frames": [
+          {
+            "cell": 0,
+            "ms": 100
+          },
+          {
+            "cell": 1,
+            "ms": 100
+          },
+          {
+            "cell": 2,
+            "ms": 100
+          },
+          {
+            "cell": 3,
+            "ms": 100
+          },
+          {
+            "cell": 4,
+            "ms": 100
+          },
+          {
+            "cell": 5,
+            "ms": 100
+          }
+        ],
+        "source": {
+          "endpoint": "/characters/animations",
+          "mode": "template",
+          "template_animation_id": "cross-punch"
+        },
+        "kind": "move",
+        "directions": [
+          "south"
+        ]
+      },
+      {
+        "id": "walk-attack",
+        "kind": "move",
+        "cells": 3,
+        "loop": true,
+        "frames": [
+          {
+            "cell": 0,
+            "ms": 108
+          },
+          {
+            "cell": 1,
+            "ms": 162
+          },
+          {
+            "cell": 2,
+            "ms": 90
+          }
+        ],
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      },
+      {
+        "id": "walk-jump",
+        "kind": "move",
+        "cells": 3,
+        "loop": true,
+        "frames": [
+          {
+            "cell": 0,
+            "ms": 80
+          },
+          {
+            "cell": 1,
+            "ms": 240
+          },
+          {
+            "cell": 2,
+            "ms": 80
+          }
+        ],
+        "directions": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
+    ],
+    "baseItem": "base",
+    "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631"
+  },
+  "materials": [
+    {
+      "id": "base_1",
+      "label": "Shirt",
+      "ramp": [
+        "#191010",
+        "#1b1010",
+        "#1a1212",
+        "#2d1916",
+        "#31323c",
+        "#3b3b46",
+        "#383f50",
+        "#44464e",
+        "#424c5c",
+        "#4d4d54",
+        "#505d6c",
+        "#5f6162",
+        "#627280",
+        "#6d7c86",
+        "#77858e",
+        "#818f96",
+        "#89979e",
+        "#96a4a8",
+        "#9eacb0",
+        "#b1b9c6",
+        "#afbdc4",
+        "#c7d4e2",
+        "#f5eae6",
+        "#f2f4ee"
+      ],
+      "variants": {},
+      "owner": "base"
+    },
+    {
+      "id": "base_2",
+      "label": "Shorts",
+      "ramp": [
+        "#191011",
+        "#1b1011",
+        "#1a1213",
+        "#2d1917",
+        "#31323d",
+        "#3b3b47",
+        "#383f51",
+        "#44464f",
+        "#424c5d",
+        "#4d4d55",
+        "#505d6d",
+        "#5f6163",
+        "#627281",
+        "#6d7c87",
+        "#77858f",
+        "#96a4a9",
+        "#9eacb1",
+        "#b1b9c7",
+        "#f2f4ef"
+      ],
+      "variants": {},
+      "owner": "base"
+    },
+    {
+      "id": "base_3",
+      "label": "Skin",
+      "ramp": [
+        "#461b24",
+        "#4a221d",
+        "#75312f",
+        "#80352d",
+        "#8c4135",
+        "#994433",
+        "#99444c",
+        "#9b493d",
+        "#a94e39",
+        "#b65941",
+        "#be6247",
+        "#c06258",
+        "#c96e4e",
+        "#d07856",
+        "#d98560",
+        "#db926f",
+        "#e4976e",
+        "#ef9585",
+        "#eea679",
+        "#f1af80",
+        "#f7bb8c",
+        "#facca9",
+        "#f9e7c9"
+      ],
+      "variants": {},
+      "owner": "base"
+    },
+    {
+      "id": "vest_leather_1",
+      "label": "Leather",
+      "ramp": [
+        "#5a3f1f",
+        "#664121",
+        "#71502d",
+        "#8b623c",
+        "#97653d",
+        "#a57e56",
+        "#b7875c"
+      ],
+      "variants": {},
+      "owner": "vest_leather"
+    },
+    {
+      "id": "vest_leather_2",
+      "label": "Outline",
+      "ramp": [
+        "#202005",
+        "#272106"
+      ],
+      "variants": {},
+      "owner": "vest_leather"
+    },
+    {
+      "id": "cape_red_1",
+      "label": "Cloth",
+      "ramp": [
+        "#260d03",
+        "#251004",
+        "#360a06",
+        "#360d05",
+        "#440303",
+        "#490f07",
+        "#6a1913",
+        "#6d1915",
+        "#812119",
+        "#8b1615",
+        "#ae342c",
+        "#bb332c"
+      ],
+      "variants": {},
+      "owner": "cape_red"
+    },
+    {
+      "id": "cape_red_2",
+      "label": "Outline",
+      "ramp": [
+        "#302e0b"
+      ],
+      "variants": {},
+      "owner": "cape_red"
+    },
+    {
+      "id": "hair_brown_1",
+      "label": "Hair",
+      "ramp": [
+        "#352618",
+        "#3f2a1a",
+        "#5a462d",
+        "#664933"
+      ],
+      "variants": {},
+      "owner": "hair_brown"
+    },
+    {
+      "id": "helmet_steel_1",
+      "label": "Metal",
+      "ramp": [
+        "#545654",
+        "#585a58",
+        "#828382",
+        "#929491",
+        "#c1c2c0"
+      ],
+      "variants": {},
+      "owner": "helmet_steel"
+    },
+    {
+      "id": "hat_wizard_1",
+      "label": "Cloth",
+      "ramp": [
+        "#040721",
+        "#162559",
+        "#214482",
+        "#2c5b9e"
+      ],
+      "variants": {},
+      "owner": "hat_wizard"
+    },
+    {
+      "id": "hat_wizard_2",
+      "label": "Detail",
+      "ramp": [
+        "#826d34",
+        "#e6d690"
+      ],
+      "variants": {},
+      "owner": "hat_wizard"
+    },
+    {
+      "id": "hat_wizard_3",
+      "label": "Detail 2",
+      "ramp": [
+        "#484f55"
+      ],
+      "variants": {},
+      "owner": "hat_wizard"
+    },
+    {
+      "id": "sword_steel_1",
+      "label": "Metal",
+      "ramp": [
+        "#3b4d53",
+        "#4e5661",
+        "#667162",
+        "#839393",
+        "#a5a89b",
+        "#a3b3ac"
+      ],
+      "variants": {},
+      "owner": "sword_steel"
+    },
+    {
+      "id": "sword_steel_2",
+      "label": "Detail",
+      "ramp": [
+        "#796d39"
+      ],
+      "variants": {},
+      "owner": "sword_steel"
+    }
+  ],
+  "slots": [
+    {
+      "id": "base",
+      "z": 10,
+      "class": "base",
+      "required": true
+    },
+    {
+      "id": "body",
+      "z": 40,
+      "class": "worn",
+      "anchor": "neck"
+    },
+    {
+      "id": "back",
+      "z": 90,
+      "class": "worn",
+      "bgZ": 4,
+      "anchor": "neck"
+    },
+    {
+      "id": "hair",
+      "z": 110,
+      "class": "rigid",
+      "bgZ": 3,
+      "anchor": "head"
+    },
+    {
+      "id": "head",
+      "z": 130,
+      "class": "rigid",
+      "anchor": "head",
+      "clips": [
+        "hair"
+      ]
+    },
+    {
+      "id": "main_hand",
+      "z": 150,
+      "class": "held",
+      "bgZ": 1,
+      "anchor": "hand_r",
+      "zOverrides": [
+        {
+          "layer": "bg",
+          "z": 5,
+          "dir": "south"
+        },
+        {
+          "layer": "bg",
+          "z": 5,
+          "dir": "east"
+        },
+        {
+          "layer": "bg",
+          "z": 5,
+          "dir": "west"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "base",
+      "name": "Base body",
+      "slot": "base",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "base_1",
+        "base_2",
+        "base_3"
+      ],
+      "prompt": "plain gray t-shirt and plain gray shorts, bald, barefoot (S2 b48, padded to 64)",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "layers": [
+        {
+          "id": "main",
+          "role": "fg",
+          "z": 10,
+          "sheets": {
+            "standing": "sprites/layers/base/base/main/standing.png",
+            "walk": "sprites/layers/base/base/main/walk.png",
+            "cross-punch": "sprites/layers/base/base/main/cross-punch.png",
+            "walk-attack": "sprites/layers/base/base/main/walk-attack.png",
+            "walk-jump": "sprites/layers/base/base/main/walk-jump.png"
+          },
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/create-character-v3",
+          "params": {
+            "image_size": 48,
+            "seed": 4321
+          },
+          "seed": 4321,
+          "requestHash": "",
+          "createdAt": "2026-10-21T05:00:00Z",
+          "produced": []
+        }
+      ],
+      "regions": "shirt-shorts"
+    },
+    {
+      "id": "vest_leather",
+      "name": "Leather vest",
+      "slot": "body",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "vest_leather_1",
+        "vest_leather_2"
+      ],
+      "prompt": "a brown leather chest armor vest covering the torso",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "walk/north/0",
+        "walk/north/1",
+        "walk/north/2",
+        "walk/north/3",
+        "walk/north/4",
+        "walk/north/5",
+        "walk/north/6",
+        "walk/north/7",
+        "cross-punch/south/0",
+        "cross-punch/south/1",
+        "cross-punch/south/2",
+        "cross-punch/south/3",
+        "cross-punch/south/4",
+        "cross-punch/south/5",
+        "standing/south/0",
+        "standing/east/0",
+        "standing/north/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-attack/north/0",
+        "walk-attack/north/1",
+        "walk-attack/north/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2",
+        "walk-jump/north/0",
+        "walk-jump/north/1",
+        "walk-jump/north/2"
+      ],
+      "layers": [
+        {
+          "id": "main",
+          "role": "fg",
+          "z": 40,
+          "sheets": {
+            "standing": "sprites/layers/body/vest_leather/main/standing.png",
+            "walk": "sprites/layers/body/vest_leather/main/walk.png",
+            "cross-punch": "sprites/layers/body/vest_leather/main/cross-punch.png",
+            "walk-attack": "sprites/layers/body/vest_leather/main/walk-attack.png",
+            "walk-jump": "sprites/layers/body/vest_leather/main/walk-jump.png"
+          },
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_chest48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:34:46.170Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_chest48_Ba",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:34:46.170Z",
+          "produced": []
+        }
+      ]
+    },
+    {
+      "id": "cape_red",
+      "name": "Red cape",
+      "slot": "back",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "cape_red_1",
+        "cape_red_2"
+      ],
+      "prompt": "a long red cloth cape hanging from the shoulders behind the back, visible at both sides of the figure",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "walk/north/0",
+        "walk/north/1",
+        "walk/north/2",
+        "walk/north/3",
+        "walk/north/4",
+        "walk/north/5",
+        "walk/north/6",
+        "walk/north/7",
+        "cross-punch/south/0",
+        "cross-punch/south/1",
+        "cross-punch/south/2",
+        "cross-punch/south/3",
+        "cross-punch/south/4",
+        "cross-punch/south/5",
+        "standing/south/0",
+        "standing/east/0",
+        "standing/north/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-attack/north/0",
+        "walk-attack/north/1",
+        "walk-attack/north/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2",
+        "walk-jump/north/0",
+        "walk-jump/north/1",
+        "walk-jump/north/2"
+      ],
+      "layers": [
+        {
+          "id": "fg",
+          "role": "fg",
+          "z": 90,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/back/cape_red/fg/standing.png",
+            "walk": "sprites/layers/back/cape_red/fg/walk.png",
+            "cross-punch": "sprites/layers/back/cape_red/fg/cross-punch.png",
+            "walk-attack": "sprites/layers/back/cape_red/fg/walk-attack.png",
+            "walk-jump": "sprites/layers/back/cape_red/fg/walk-jump.png"
+          }
+        },
+        {
+          "id": "bg",
+          "role": "bg",
+          "z": 4,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/back/cape_red/bg/standing.png",
+            "walk": "sprites/layers/back/cape_red/bg/walk.png",
+            "cross-punch": "sprites/layers/back/cape_red/bg/cross-punch.png",
+            "walk-attack": "sprites/layers/back/cape_red/bg/walk-attack.png",
+            "walk-jump": "sprites/layers/back/cape_red/bg/walk-jump.png"
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "cape48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:29.994Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/transfer-outfit-v2",
+          "params": {
+            "s2Run": "cape48_B",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:29.994Z",
+          "produced": []
+        }
+      ]
+    },
+    {
+      "id": "hair_brown",
+      "name": "Messy brown hair",
+      "slot": "hair",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "hair_brown_1"
+      ],
+      "prompt": "short messy dark brown hair covering the top, back and sides of the head, face visible, no hat",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "walk/north/0",
+        "walk/north/1",
+        "walk/north/2",
+        "walk/north/3",
+        "walk/north/4",
+        "walk/north/5",
+        "walk/north/6",
+        "walk/north/7",
+        "cross-punch/south/0",
+        "cross-punch/south/1",
+        "cross-punch/south/2",
+        "cross-punch/south/3",
+        "cross-punch/south/4",
+        "cross-punch/south/5",
+        "standing/south/0",
+        "standing/east/0",
+        "standing/north/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-attack/north/0",
+        "walk-attack/north/1",
+        "walk-attack/north/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2",
+        "walk-jump/north/0",
+        "walk-jump/north/1",
+        "walk-jump/north/2"
+      ],
+      "layers": [
+        {
+          "id": "fg",
+          "role": "fg",
+          "z": 110,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/hair/hair_brown/fg/standing.png",
+            "walk": "sprites/layers/hair/hair_brown/fg/walk.png",
+            "cross-punch": "sprites/layers/hair/hair_brown/fg/cross-punch.png",
+            "walk-attack": "sprites/layers/hair/hair_brown/fg/walk-attack.png",
+            "walk-jump": "sprites/layers/hair/hair_brown/fg/walk-jump.png"
+          }
+        },
+        {
+          "id": "bg",
+          "role": "bg",
+          "z": 3,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/hair/hair_brown/bg/standing.png",
+            "walk": "sprites/layers/hair/hair_brown/bg/walk.png",
+            "cross-punch": "sprites/layers/hair/hair_brown/bg/cross-punch.png",
+            "walk-attack": "sprites/layers/hair/hair_brown/bg/walk-attack.png",
+            "walk-jump": "sprites/layers/hair/hair_brown/bg/walk-jump.png"
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_hair48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:32:28.302Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_hair48_Ba",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:32:28.302Z",
+          "produced": []
+        }
+      ]
+    },
+    {
+      "id": "helmet_steel",
+      "name": "Steel helmet",
+      "slot": "head",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "helmet_steel_1"
+      ],
+      "prompt": "a simple gray steel knight helmet covering the top and sides of the head, face visible",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "walk/north/0",
+        "walk/north/1",
+        "walk/north/2",
+        "walk/north/3",
+        "walk/north/4",
+        "walk/north/5",
+        "walk/north/6",
+        "walk/north/7",
+        "cross-punch/south/0",
+        "cross-punch/south/1",
+        "cross-punch/south/2",
+        "cross-punch/south/3",
+        "cross-punch/south/4",
+        "cross-punch/south/5",
+        "standing/south/0",
+        "standing/east/0",
+        "standing/north/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-attack/north/0",
+        "walk-attack/north/1",
+        "walk-attack/north/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2",
+        "walk-jump/north/0",
+        "walk-jump/north/1",
+        "walk-jump/north/2"
+      ],
+      "layers": [
+        {
+          "id": "main",
+          "role": "fg",
+          "z": 130,
+          "sheets": {
+            "standing": "sprites/layers/head/helmet_steel/main/standing.png",
+            "walk": "sprites/layers/head/helmet_steel/main/walk.png",
+            "cross-punch": "sprites/layers/head/helmet_steel/main/cross-punch.png",
+            "walk-attack": "sprites/layers/head/helmet_steel/main/walk-attack.png",
+            "walk-jump": "sprites/layers/head/helmet_steel/main/walk-jump.png"
+          },
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "helmet48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:28.966Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "helmet48_Ba",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:28.966Z",
+          "produced": []
+        }
+      ]
+    },
+    {
+      "id": "hat_wizard",
+      "name": "Wizard hat",
+      "slot": "head",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "hat_wizard_1",
+        "hat_wizard_2",
+        "hat_wizard_3"
+      ],
+      "prompt": "a tall pointed blue wizard hat with a wide brim",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "standing/south/0",
+        "standing/east/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2"
+      ],
+      "layers": [
+        {
+          "id": "main",
+          "role": "fg",
+          "z": 130,
+          "sheets": {
+            "standing": "sprites/layers/head/hat_wizard/main/standing.png",
+            "walk": "sprites/layers/head/hat_wizard/main/walk.png",
+            "cross-punch": "sprites/layers/head/hat_wizard/main/cross-punch.png",
+            "walk-attack": "sprites/layers/head/hat_wizard/main/walk-attack.png",
+            "walk-jump": "sprites/layers/head/hat_wizard/main/walk-jump.png"
+          },
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          }
+        }
+      ],
+      "hides": [],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "wizardhat48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:30.516Z",
+          "produced": []
+        }
+      ]
+    },
+    {
+      "id": "sword_steel",
+      "name": "Steel longsword",
+      "slot": "main_hand",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "sword_steel_1",
+        "sword_steel_2"
+      ],
+      "prompt": "a steel longsword held in the character's right hand, blade pointing down and slightly outward",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "walk/north/0",
+        "walk/north/1",
+        "walk/north/2",
+        "walk/north/3",
+        "walk/north/4",
+        "walk/north/5",
+        "walk/north/6",
+        "walk/north/7",
+        "cross-punch/south/0",
+        "cross-punch/south/1",
+        "cross-punch/south/2",
+        "cross-punch/south/3",
+        "cross-punch/south/4",
+        "cross-punch/south/5",
+        "standing/south/0",
+        "standing/east/0",
+        "standing/north/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-attack/north/0",
+        "walk-attack/north/1",
+        "walk-attack/north/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2",
+        "walk-jump/north/0",
+        "walk-jump/north/1",
+        "walk-jump/north/2"
+      ],
+      "layers": [
+        {
+          "id": "fg",
+          "role": "fg",
+          "z": 150,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/main_hand/sword_steel/fg/standing.png",
+            "walk": "sprites/layers/main_hand/sword_steel/fg/walk.png",
+            "cross-punch": "sprites/layers/main_hand/sword_steel/fg/cross-punch.png",
+            "walk-attack": "sprites/layers/main_hand/sword_steel/fg/walk-attack.png",
+            "walk-jump": "sprites/layers/main_hand/sword_steel/fg/walk-jump.png"
+          }
+        },
+        {
+          "id": "bg",
+          "role": "bg",
+          "z": 1,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/main_hand/sword_steel/bg/standing.png",
+            "walk": "sprites/layers/main_hand/sword_steel/bg/walk.png",
+            "cross-punch": "sprites/layers/main_hand/sword_steel/bg/cross-punch.png",
+            "walk-attack": "sprites/layers/main_hand/sword_steel/bg/walk-attack.png",
+            "walk-jump": "sprites/layers/main_hand/sword_steel/bg/walk-jump.png"
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "sword48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:29.481Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "sword48_Ba",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:29.481Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/transfer-outfit-v2",
+          "params": {
+            "s2Run": "sword48_C",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:17:29.481Z",
+          "produced": []
+        }
+      ]
+    },
+    {
+      "id": "hair_brown~helmet_steel",
+      "name": "Messy brown hair under Steel helmet",
+      "slot": "hair",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "hair_brown_1"
+      ],
+      "prompt": "short messy dark brown hair covering the top, back and sides of the head, face visible, no hat",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "walk/north/0",
+        "walk/north/1",
+        "walk/north/2",
+        "walk/north/3",
+        "walk/north/4",
+        "walk/north/5",
+        "walk/north/6",
+        "walk/north/7",
+        "cross-punch/south/0",
+        "cross-punch/south/1",
+        "cross-punch/south/2",
+        "cross-punch/south/3",
+        "cross-punch/south/4",
+        "cross-punch/south/5",
+        "standing/south/0",
+        "standing/east/0",
+        "standing/north/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-attack/north/0",
+        "walk-attack/north/1",
+        "walk-attack/north/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2",
+        "walk-jump/north/0",
+        "walk-jump/north/1",
+        "walk-jump/north/2"
+      ],
+      "layers": [
+        {
+          "id": "fg",
+          "role": "fg",
+          "z": 110,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/hair/hair_brown~helmet_steel/fg/standing.png",
+            "walk": "sprites/layers/hair/hair_brown~helmet_steel/fg/walk.png",
+            "cross-punch": "sprites/layers/hair/hair_brown~helmet_steel/fg/cross-punch.png",
+            "walk-attack": "sprites/layers/hair/hair_brown~helmet_steel/fg/walk-attack.png",
+            "walk-jump": "sprites/layers/hair/hair_brown~helmet_steel/fg/walk-jump.png"
+          }
+        },
+        {
+          "id": "bg",
+          "role": "bg",
+          "z": 3,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/hair/hair_brown~helmet_steel/bg/standing.png",
+            "walk": "sprites/layers/hair/hair_brown~helmet_steel/bg/walk.png",
+            "cross-punch": "sprites/layers/hair/hair_brown~helmet_steel/bg/cross-punch.png",
+            "walk-attack": "sprites/layers/hair/hair_brown~helmet_steel/bg/walk-attack.png",
+            "walk-jump": "sprites/layers/hair/hair_brown~helmet_steel/bg/walk-jump.png"
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_hair48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:32:28.302Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_hair48_Ba",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:32:28.302Z",
+          "produced": []
+        }
+      ],
+      "variantOf": "hair_brown",
+      "under": "helmet_steel"
+    },
+    {
+      "id": "hair_brown~hat_wizard",
+      "name": "Messy brown hair under Wizard hat",
+      "slot": "hair",
+      "status": "accepted",
+      "mirror": "flip",
+      "materials": [
+        "hair_brown_1"
+      ],
+      "prompt": "short messy dark brown hair covering the top, back and sides of the head, face visible, no hat",
+      "baseHash": "sha256:4b351072f3406475a5e05c2ed54c4d1d6d75c4bd8339434f41b69c948f97d631",
+      "coverage": [
+        "walk/south/0",
+        "walk/south/1",
+        "walk/south/2",
+        "walk/south/3",
+        "walk/south/4",
+        "walk/south/5",
+        "walk/south/6",
+        "walk/south/7",
+        "walk/east/0",
+        "walk/east/1",
+        "walk/east/2",
+        "walk/east/3",
+        "walk/east/4",
+        "walk/east/5",
+        "walk/east/6",
+        "walk/east/7",
+        "walk/north/0",
+        "walk/north/1",
+        "walk/north/2",
+        "walk/north/3",
+        "walk/north/4",
+        "walk/north/5",
+        "walk/north/6",
+        "walk/north/7",
+        "cross-punch/south/0",
+        "cross-punch/south/1",
+        "cross-punch/south/2",
+        "cross-punch/south/3",
+        "cross-punch/south/4",
+        "cross-punch/south/5",
+        "standing/south/0",
+        "standing/east/0",
+        "standing/north/0",
+        "walk-attack/south/0",
+        "walk-attack/south/1",
+        "walk-attack/south/2",
+        "walk-attack/east/0",
+        "walk-attack/east/1",
+        "walk-attack/east/2",
+        "walk-attack/north/0",
+        "walk-attack/north/1",
+        "walk-attack/north/2",
+        "walk-jump/south/0",
+        "walk-jump/south/1",
+        "walk-jump/south/2",
+        "walk-jump/east/0",
+        "walk-jump/east/1",
+        "walk-jump/east/2",
+        "walk-jump/north/0",
+        "walk-jump/north/1",
+        "walk-jump/north/2"
+      ],
+      "layers": [
+        {
+          "id": "fg",
+          "role": "fg",
+          "z": 110,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/hair/hair_brown~hat_wizard/fg/standing.png",
+            "walk": "sprites/layers/hair/hair_brown~hat_wizard/fg/walk.png",
+            "cross-punch": "sprites/layers/hair/hair_brown~hat_wizard/fg/cross-punch.png",
+            "walk-attack": "sprites/layers/hair/hair_brown~hat_wizard/fg/walk-attack.png",
+            "walk-jump": "sprites/layers/hair/hair_brown~hat_wizard/fg/walk-jump.png"
+          }
+        },
+        {
+          "id": "bg",
+          "role": "bg",
+          "z": 3,
+          "cell": {
+            "w": 64,
+            "h": 64
+          },
+          "pivot": {
+            "x": 32,
+            "y": 64
+          },
+          "sheets": {
+            "standing": "sprites/layers/hair/hair_brown~hat_wizard/bg/standing.png",
+            "walk": "sprites/layers/hair/hair_brown~hat_wizard/bg/walk.png",
+            "cross-punch": "sprites/layers/hair/hair_brown~hat_wizard/bg/cross-punch.png",
+            "walk-attack": "sprites/layers/hair/hair_brown~hat_wizard/bg/walk-attack.png",
+            "walk-jump": "sprites/layers/hair/hair_brown~hat_wizard/bg/walk-jump.png"
+          }
+        }
+      ],
+      "provenance": [
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_hair48_A",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:32:28.302Z",
+          "produced": []
+        },
+        {
+          "endpoint": "/edit-animation-v2",
+          "params": {
+            "s2Run": "b5_hair48_Ba",
+            "chromaKey": "green"
+          },
+          "seed": 7,
+          "requestHash": "",
+          "usage": {
+            "generations": 10
+          },
+          "createdAt": "2026-10-21T05:32:28.302Z",
+          "produced": []
+        }
+      ],
+      "variantOf": "hair_brown",
+      "under": "hat_wizard"
+    }
+  ],
+  "presets": [
+    {
+      "id": "current",
+      "name": "Current look",
+      "items": {
+        "base": "base",
+        "body": "vest_leather",
+        "back": "cape_red",
+        "hair": "hair_brown",
+        "head": "helmet_steel",
+        "main_hand": "sword_steel"
+      },
+      "variants": {}
+    },
+    {
+      "id": "adventurer",
+      "name": "Adventurer",
+      "items": {
+        "base": "base",
+        "body": "vest_leather",
+        "back": "cape_red",
+        "hair": "hair_brown",
+        "head": "helmet_steel",
+        "main_hand": "sword_steel"
+      },
+      "variants": {}
+    },
+    {
+      "id": "base-only",
+      "name": "Base only",
+      "items": {
+        "base": "base",
+        "body": null,
+        "back": null,
+        "hair": null,
+        "head": null,
+        "main_hand": null
+      },
+      "variants": {}
+    }
+  ],
+  "exportId": "adventurer_copy_448780c26d25",
+  "export": {
+    "exportedAt": "2026-12-04T11:00:25.370Z",
+    "layout": "pixeldoll-sheets/3",
+    "engines": [
+      "javascript"
+    ],
+    "pixelsPerUnit": 64,
+    "roles": {
+      "idle": [
+        {
+          "clip": "standing",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        }
+      ],
+      "walk": [
+        {
+          "clip": "walk",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        },
+        {
+          "clip": "standing",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        }
+      ],
+      "run": [
+        {
+          "clip": "walk",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        },
+        {
+          "clip": "standing",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "clip": "cross-punch",
+          "directions": [
+            "south"
+          ]
+        },
+        {
+          "clip": "walk-attack",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        }
+      ],
+      "jump": [
+        {
+          "clip": "walk-jump",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        }
+      ],
+      "attackUp": [
+        {
+          "clip": "cross-punch",
+          "directions": [
+            "south"
+          ]
+        },
+        {
+          "clip": "walk-attack",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        }
+      ],
+      "attackDown": [
+        {
+          "clip": "cross-punch",
+          "directions": [
+            "south"
+          ]
+        },
+        {
+          "clip": "walk-attack",
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west"
+          ]
+        }
+      ]
+    },
+    "omissions": [
+      {
+        "clip": "standing",
+        "direction": "north",
+        "items": [
+          "hat_wizard"
+        ]
+      },
+      {
+        "clip": "standing",
+        "direction": "west",
+        "items": [
+          "vest_leather",
+          "cape_red",
+          "hair_brown",
+          "helmet_steel",
+          "hat_wizard",
+          "sword_steel",
+          "hair_brown~helmet_steel",
+          "hair_brown~hat_wizard"
+        ]
+      },
+      {
+        "clip": "walk",
+        "direction": "north",
+        "items": [
+          "hat_wizard"
+        ]
+      },
+      {
+        "clip": "cross-punch",
+        "direction": "south",
+        "items": [
+          "hat_wizard"
+        ]
+      },
+      {
+        "clip": "walk-attack",
+        "direction": "north",
+        "items": [
+          "hat_wizard"
+        ]
+      },
+      {
+        "clip": "walk-jump",
+        "direction": "north",
+        "items": [
+          "hat_wizard"
+        ]
+      }
+    ],
+    "rows": [
+      "south",
+      "east",
+      "north"
+    ]
+  }
+}
